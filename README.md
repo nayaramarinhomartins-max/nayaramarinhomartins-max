@@ -25,7 +25,7 @@ Nao faco sites. Faco sistemas que substituem planilhas, eliminam retrabalho e au
 React · TypeScript · Vite · Tailwind CSS · HTML/CSS/JS
 
 **Backend**
-Node.js · Python · Flask · Express
+Node.js · Python · Go · Flask · Express
 
 **Banco de dados**
 Supabase · PostgreSQL
@@ -39,10 +39,12 @@ n8n · Playwright · Web Scraping
 
 | Projeto | Descricao | Stack |
 |---|---|---|
+| [ProspectIA Track](https://github.com/nayaramarinhomartins-max/prospectia-track) | API de rastreamento de pedidos multi transportadora, painel admin e notificacoes automaticas | Go |
 | [RankFinance](https://github.com/nayaramarinhomartins-max/rankfinance) | Plataforma financeira SaaS com DRE, fluxo de caixa e modulo fiscal | React · Supabase · Google Apps Script |
 | [PrintFlow](https://github.com/nayaramarinhomartins-max/printflow) | Sistema de gestao para empresas graficas | React · TypeScript · Supabase |
 | [SobrouQuantoML](https://github.com/nayaramarinhomartins-max/sobrouquantoml) | Calculadora de margem real para vendedores do Mercado Livre | React · TypeScript · Supabase |
-| [ProspectIA CRM](https://github.com/nayaramarinhomartins-max/prospectia-crm) | CRM de gestao comercial e pipeline de vendas | HTML · CSS · JS |
+| [ProspectIA CRM](https://github.com/nayaramarinhomartins-max/prospectia-crm-v4) | CRM de prospeccao B2B com captura de leads, SDR e pipeline | Python · Flask |
+| [Impostometro de Assis](https://github.com/nayaramarinhomartins-max/impostometro-assis) | Transparencia publica: coleta, cruzamento e publicacao de dados abertos da prefeitura | Python |
 | [Atendimento IA](https://github.com/nayaramarinhomartins-max/atendimento-ia-templates) | Templates de atendimento com IA para profissionais liberais | HTML · CSS · JS · n8n |
 
 ---
