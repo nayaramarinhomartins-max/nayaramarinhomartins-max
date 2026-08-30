@@ -1,3 +1,5 @@
+![Capa](capa_github.png)
+
 # Nayara Martins
 
 Desenvolvedora de sistemas para empresas — construo software que resolve problemas reais de negocio.
